@@ -1,0 +1,38 @@
+[
+  {
+    "course_name": "창의설계입문",
+    "year": "2025",
+    "semester": "1",
+    "grade": "A0"
+  },
+  {
+    "course_name": "지능형로봇의이해",
+    "year": "2025",
+    "semester": "1",
+    "grade": "A0"
+  },
+  {
+    "course_name": "이산수학",
+    "year": "2025",
+    "semester": "2",
+    "grade": "A+"
+  },
+  {
+    "course_name": "로봇명사와의만남",
+    "year": "2025",
+    "semester": "2",
+    "grade": "A+"
+  },
+  {
+    "course_name": "C프로그래밍",
+    "year": "2025",
+    "semester": "1",
+    "grade": "A+"
+  },
+  {
+    "course_name": "파이썬프로그래밍",
+    "year": "2025",
+    "semester": "2",
+    "grade": "A0"
+  }
+]
